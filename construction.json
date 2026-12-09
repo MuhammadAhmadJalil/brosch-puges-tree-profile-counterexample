@@ -1,0 +1,13 @@
+{
+  "tree_type": "rooted full binary tree",
+  "join": ["Cat(106*m)", ["Cat(47*m)", "Cat(47*m)"]],
+  "m": "positive integer",
+  "total_leaves": "200*m",
+  "leaf_proportions": ["53/100", "47/200", "47/200"],
+  "balanced_point_family": {
+    "join": ["Cat(a*N)", ["Cat(b*N)", "Cat(b*N)"]],
+    "a_interval": ["1/2", "53/100"],
+    "b": "(1-a)/2",
+    "integer_rounding": "floor first two leaf counts; use remainder for third"
+  }
+}
